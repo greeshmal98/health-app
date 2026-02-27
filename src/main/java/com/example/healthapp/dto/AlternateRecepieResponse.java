@@ -8,7 +8,7 @@ public class AlternateRecepieResponse {
     private List<String> steps;
 
 
-    public AlternateRecepieResponse() {
+    public AlternateRecepieResponse(String severity, List<String> hometips, String warning, String escalationRequired) {
     }
 
     public AlternateRecepieResponse(List<String> ingredients, List<String> steps) {

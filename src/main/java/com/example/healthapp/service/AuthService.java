@@ -87,9 +87,9 @@ public class AuthService {
     }
 
 
-    /**
-     * Create refresh token entity
-     */
+
+     //------------------ Create refresh token entity--------------------
+
     private RefreshToken createRefreshToken(User user) {
 
         RefreshToken refreshToken = new RefreshToken();
